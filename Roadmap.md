@@ -2,7 +2,7 @@
 
 ### v3.9.5
 * Switch the MTA - `postfix` => `opensmtpd`
-* Switch the nginx builds, restoring _Stretch_ support - `nginx-custom` => `openresty`
+* Switch the nginx builds, compile nginx-ee from source
 * Fix the update stack, thus fixing [#7](https://github.com/WordOps/WordOps/issues/7)
 * Bugfixes
 
