@@ -9,6 +9,7 @@
 
 ### v3.9.5
 * Fix the `--le` stack/commands
+* Update install script to automate migration from EasyEngine v3
 * Include a script that sets some fundamental security configs
 * Switch the nginx builds, compile nginx-ee from source
 
