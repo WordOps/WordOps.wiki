@@ -23,7 +23,7 @@ Then, you can remove EE configurations and packages :
 The last step is removing outdated PHP versions : 
 
 ```bash
-    apt-get -y autoremove php5.6-fpm php5.6-common --purge
-    apt-get -y autoremove php7.0-fpm php7.0-common --purge
-    apt-get -y autoremove php7.1-fpm php7.1-common --purge
+apt-get -y autoremove php5.6-fpm php5.6-common --purge
+apt-get -y autoremove php7.0-fpm php7.0-common --purge
+apt-get -y autoremove php7.1-fpm php7.1-common --purge
 ```
