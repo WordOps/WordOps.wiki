@@ -13,5 +13,5 @@
 * Include a script that sets some fundamental security configs
 * Switch the nginx builds, compile nginx-ee from source
 
-### v4.0
+### v4.0 (First WordOps stable release)
 * Include Virtubox' Dashboard as an option (see [#5](https://github.com/WordOps/WordOps/issues/5))
