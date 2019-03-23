@@ -1,4 +1,5 @@
-We are still working on the automated migration script from EasyEngine v3 to WordOps, it should be available soon.
+Migration from EasyEngine v3 is now handled by WordOps install script.
+Here some additional informations : 
 
 ## Previous PHP versions support
 
@@ -7,20 +8,7 @@ This way, if you have some sites still running with PHP 5.6 or PHP 7.0, installi
 
 ## Cleaning up EEv3
 
-At first you can backup previous EasyEngine installation with the following command : 
-
-```bash
-tar -I pigz -cvf $HOME/ee-backup.tar.gz /etc/ee /var/lib/ee /usr/lib/ee/templates
-```
-
-Then, you can remove EE configurations and packages : 
-
-```bash
- rm -rf /etc/ee /var/lib/ee /usr/lib/ee /usr/local/bin/ee /etc/bash_completion.d/ee_auto.rc
- rm -rf /usr/local/lib/python3.6/dist-packages/ee-3.*
-```
-
-The last step is removing outdated PHP versions : 
+EasyEngine v3 configuration backup is automatically performed by WordOps install script but if you don't need previous php version anymore, you can remove them  : 
 
 ```bash
 apt-get -y autoremove php5.6-fpm php5.6-common --purge
